@@ -1,0 +1,145 @@
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 100px;
+    z-index: 10;
+}
+
+.logo {
+    color: white;
+    font-size: 50px;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.logo:hover {
+    color: rgb(139, 220, 17);
+}
+
+.menu-icono {
+    color: white;
+    font-size: 50px;
+    cursor: pointer;
+    display: none;
+}
+
+#menu {
+    display: none;
+}
+
+.nav {
+    display: flex;
+    margin-left: 40px;
+}
+
+.nav li {
+    margin: 0 10px;
+}
+
+.nav li a {
+    color: white;
+    font-weight: bold;
+    font-size: 23px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav li:hover a {
+    color: rgb(139, 220, 17);
+}
+
+.login a {
+    color: white;
+    font-weight: bold;
+    font-size: 23px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login a:hover {
+    color: rgb(139, 220, 17);
+}
+
+@media (max-width: 767px) {
+
+    .auth-header {
+text-align: center;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .menu-icono {
+        display: block;
+    }
+
+    .nav {
+        position: absolute;
+        top: 90%;
+        margin: 0;
+        left: 0;
+        right: 0;
+        background: rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(5px);
+        display: none;
+    }
+
+    #menu:checked~.nav {
+        display: block;
+    }
+
+    .nav li {
+        padding: 5px;
+    }
+
+    .nav li a {
+        font-size: 18px;
+    }
+
+    .login {
+        display: none;
+    }
+
+    .login a {
+        font-size: 22px;
+    }
+
+    #menu:checked~.login {
+        display: flex;
+        position: absolute;
+        right: 0;
+        top: 95%;
+        margin-right: 20px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .logo {
+        font-size: 32px;
+    }
+
+    .nav li a {
+        font-size: 20px;
+    }
+
+    .redes i {
+        font-size: 19px;
+    }
+
+    .login {
+        margin-left: 15px;
+        text-align: center;
+    }
+
+}

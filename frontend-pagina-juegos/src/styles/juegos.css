@@ -1,0 +1,182 @@
+.seccion-juegos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.listaJuegos {
+    margin-top: 8%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    justify-items: center;
+    gap: 2rem;
+    padding: 2rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.listaJuegos img {
+    width: 230px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.5s;
+    border-style: groove;
+}
+
+.listaJuegos img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    max-width: 700px;
+    width: 90%;
+    background-color: white;
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-height: 90vh;
+}
+
+
+.modal-content h4 span {
+    padding: 0 10px;
+    border-right: 1px solid rgba(41, 41, 41, 0.5);
+}
+
+.modal-content h4 span:first-child {
+    padding-left: 0;
+}
+
+.modal-content h4 span:last-child {
+    border-right: none;
+}
+
+.coverModal {
+    width: 300px;
+    margin-right: 50px;
+    border-radius: 15px;
+    border-style: groove;
+    border-width: 2px;
+    border-color: white;
+}
+
+.modalBoton {
+    position: relative;
+}
+
+.modalBoton button {
+    position: relative;
+    position: relative;
+    display: inline-block;
+    margin-right: 10px;
+    background-color: red;
+    color: white;
+    padding: 6px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-radius: 30px;
+    transition: 0.5s;
+    cursor: pointer;
+    border: 0;
+}
+
+.modalBoton button:hover {
+    background-color: rgb(165, 1, 1);
+}
+
+.modalBoton button:nth-child(2) {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.2)
+}
+
+.modalBoton button:hover:nth-child(2) {
+    background-color: rgb(47, 255, 78);
+}
+
+.atras {
+    margin-inline: 40%;
+    padding: 5px;
+    font-size: 15px;
+    text-transform: uppercase;
+    border-radius: 20px;
+    border-width: 1px;
+    cursor: pointer;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    transition: 0.5s;
+}
+
+.atras:hover {
+    background-color: rgb(137, 5, 5);
+}
+
+@media (max-width: 767px) {
+    .listaJuegos {
+        margin-top: 20%;
+    }
+
+    .modal {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .coverModal {
+        width: 200px;
+        margin-left: 12%;
+    }
+
+    .modal-content {
+        margin-top: 20px;
+        max-width: 290px;
+        max-height: 60vh;
+        font-size: 14px;
+    }
+
+    .modalBoton button {
+        margin-top: 10px;
+        font-size: 12px;
+    }
+
+    .atras {
+        margin-inline: 35%;
+        font-size: 12px;
+    }
+
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .listaJuegos {
+        margin-top: 10%;
+    }
+
+    .coverModal {
+        width: 270px;
+        margin-right: 40px;
+    }
+
+    .modal-content {
+        max-width: 500px;
+    }
+}

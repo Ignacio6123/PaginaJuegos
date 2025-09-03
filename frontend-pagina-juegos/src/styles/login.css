@@ -1,0 +1,112 @@
+#login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.loginSection {
+  margin: 0 auto;
+  padding: 20px;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 18% 35%;
+  background-color: rgb(53, 52, 52);
+  box-shadow: 0 0 15px #70e509;
+  padding: 25px;
+  border-radius: 20px;
+}
+
+.form h2 {
+  text-align: center;
+  color: #15ca21;
+}
+
+.loginSection form div {
+
+  margin-bottom: 10px;
+}
+
+.loginSection form label {
+  display: block;
+  margin-bottom: 5px;
+  color: #15ca21;
+  font-weight: bold;
+}
+
+.loginSection form input {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  background-color: rgb(53, 52, 52);
+  color:white;
+  border-radius: 10px;
+  border-color: #15ca21;
+  border-style: groove;
+}
+
+.loginSection form input::placeholder {
+  color: white;
+}
+
+.mensajeError {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.loginSection form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #15ca21;
+  color: rgb(53, 52, 52);
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.toggleText {
+  text-align: center;
+  margin-top: 10px;
+  color: white;
+}
+
+.toggleLink {
+  color: #15ca21;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.error{
+  color: red;
+  font-weight: bold;
+  text-align:start;
+  margin-left: 10px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 767px) {
+
+  .form {
+    margin: 0;
+  }
+
+  .form label {
+    margin-top: 20px;
+  }
+
+  .form button {
+    margin-top: 20px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+}
